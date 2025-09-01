@@ -1,0 +1,15 @@
+C:\Faculdade\POO_252_noite\EncapsulamentoConta\obj\Debug\net8.0\EncapsulamentoConta.GeneratedMSBuildEditorConfig.editorconfig
+C:\Faculdade\POO_252_noite\EncapsulamentoConta\obj\Debug\net8.0\EncapsulamentoConta.AssemblyInfoInputs.cache
+C:\Faculdade\POO_252_noite\EncapsulamentoConta\obj\Debug\net8.0\EncapsulamentoConta.AssemblyInfo.cs
+C:\Faculdade\POO_252_noite\EncapsulamentoConta\obj\Debug\net8.0\EncapsulamentoConta.csproj.CoreCompileInputs.cache
+C:\Faculdade\POO_252_noite\EncapsulamentoConta\obj\Debug\net8.0\EncapsulamentoConta.sourcelink.json
+C:\Faculdade\POO_252_noite\EncapsulamentoConta\bin\Debug\net8.0\EncapsulamentoConta.exe
+C:\Faculdade\POO_252_noite\EncapsulamentoConta\bin\Debug\net8.0\EncapsulamentoConta.deps.json
+C:\Faculdade\POO_252_noite\EncapsulamentoConta\bin\Debug\net8.0\EncapsulamentoConta.runtimeconfig.json
+C:\Faculdade\POO_252_noite\EncapsulamentoConta\bin\Debug\net8.0\EncapsulamentoConta.dll
+C:\Faculdade\POO_252_noite\EncapsulamentoConta\bin\Debug\net8.0\EncapsulamentoConta.pdb
+C:\Faculdade\POO_252_noite\EncapsulamentoConta\obj\Debug\net8.0\EncapsulamentoConta.dll
+C:\Faculdade\POO_252_noite\EncapsulamentoConta\obj\Debug\net8.0\refint\EncapsulamentoConta.dll
+C:\Faculdade\POO_252_noite\EncapsulamentoConta\obj\Debug\net8.0\EncapsulamentoConta.pdb
+C:\Faculdade\POO_252_noite\EncapsulamentoConta\obj\Debug\net8.0\EncapsulamentoConta.genruntimeconfig.cache
+C:\Faculdade\POO_252_noite\EncapsulamentoConta\obj\Debug\net8.0\ref\EncapsulamentoConta.dll

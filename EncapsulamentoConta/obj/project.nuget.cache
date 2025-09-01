@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Zvon/gDeJMo=",
+  "success": true,
+  "projectFilePath": "C:\\Faculdade\\POO_252_noite\\EncapsulamentoConta\\EncapsulamentoConta.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\bryan\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.19\\microsoft.aspnetcore.app.ref.8.0.19.nupkg.sha512"
+  ],
+  "logs": []
+}
